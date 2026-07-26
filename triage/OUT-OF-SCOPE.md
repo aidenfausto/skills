@@ -77,8 +77,8 @@ During triage (Step 1: Gather context), read all files in `.out-of-scope/`. When
 
 The maintainer may:
 
-- **Confirm** — recommend adding the new issue to the existing file's "Prior requests" list, then recommend closing it
-- **Reconsider** — recommend deleting or updating the out-of-scope file, and let the issue proceed through normal triage
+- **Confirm** — the new issue gets added to the existing file's "Prior requests" list, then closed
+- **Reconsider** — the out-of-scope file gets deleted or updated, and the issue proceeds through normal triage
 - **Disagree** — the issues are related but distinct, proceed with normal triage
 
 ## When to write to `.out-of-scope/`
@@ -93,8 +93,8 @@ The flow:
 2. Check if a matching `.out-of-scope/` file already exists
 3. If yes: append the new issue to the "Prior requests" list
 4. If no: create a new file with the concept name, decision, reason, and first prior request
-5. Prepare a comment explaining the decision and mentioning the `.out-of-scope/` file
-6. Recommend closing the issue with the `wontfix` label
+5. Post a comment on the issue explaining the decision and mentioning the `.out-of-scope/` file
+6. Close the issue with the `wontfix` label
 
 ## Updating or removing out-of-scope files
 
