@@ -1,6 +1,6 @@
 ---
-name: teach
-description: Teach the user a new skill or concept, within this workspace.
+name: teach（教学·手动）
+description: 多session教学工作区，支持课程、学习记录、参考材料的状态化管理。Stateful multi-session teaching workspace.
 disable-model-invocation: true
 argument-hint: "What would you like to learn about?"
 ---

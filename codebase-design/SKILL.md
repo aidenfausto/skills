@@ -1,6 +1,6 @@
 ---
-name: codebase-design
-description: Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.
+name: codebase-design（深模块设计词汇·↑被架构改进调用）
+description: 当你觉得某个模块接口太复杂、想拆分或合并模块、或讨论「这个功能应该放在哪」时，用它提供的词汇（depth、seam、adapter、locality）来分析和设计。Shared vocabulary for designing deep modules.
 ---
 
 # Codebase Design

@@ -1,6 +1,6 @@
 ---
-name: tdd
-description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+name: tdd（测试驱动·↑被implement调用）
+description: 红绿循环：先写失败测试，再写最少代码通过，不在这一步重构。单独手动触发用于只写某个行为的测试；也被implement内部调用。Red-green-refactor loop, test-first development.
 ---
 
 # Test-Driven Development

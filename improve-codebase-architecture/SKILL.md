@@ -1,6 +1,6 @@
 ---
-name: improve-codebase-architecture
-description: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
+name: improve-codebase-architecture（架构改进·手动）
+description: 扫描架构摩擦点，生成可视化HTML报告并逐个改进。Scan for deepening opportunities, present HTML report.
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
-name: ask-matt
-description: Ask which skill or flow fits your situation. A router over the skills in this repo.
+name: ask-matt（技能路由·手动）
+description: 不知道该用哪个skill时的入口，列出所有场景和对应skill，帮你选。Entry router: ask which skill or flow fits your situation.
 disable-model-invocation: true
 ---
 

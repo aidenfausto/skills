@@ -1,6 +1,6 @@
 ---
-name: to-spec
-description: Turn the current conversation into a spec and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed.
+name: to-spec（生成规格·手动）
+description: 把当前对话已讨论的内容综合成一份spec（类似PRD），发布到issue tracker。不会重新采访你，只做综合。Synthesize conversation into a spec and publish.
 disable-model-invocation: true
 ---
 

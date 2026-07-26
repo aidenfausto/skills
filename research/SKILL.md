@@ -1,6 +1,6 @@
 ---
-name: research
-description: Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.
+name: research（调研·手动）
+description: 把阅读工作甩给后台agent，它查一手资料并输出带引用的Markdown，你继续干别的。Background agent investigates against primary sources.
 ---
 
 Spin up a **background agent** to do the research, so you keep working while it reads.

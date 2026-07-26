@@ -1,6 +1,6 @@
 ---
-name: writing-great-skills
-description: Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.
+name: writing-great-skills（写技能指南·手动）
+description: 编写或编辑skill时的参考：怎么写description、步骤、参考材料、何时拆分skill。Reference for writing predictable, well-structured skills.
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
-name: triage
-description: Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs.
+name: triage（分类处理·手动）
+description: 将issue tracker上的原始issue经过分类→验证→追问→写agent-ready brief的状态机。内部调用grilling做追问。Move issues through triage roles.
 disable-model-invocation: true
 ---
 

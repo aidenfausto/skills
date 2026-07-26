@@ -1,6 +1,6 @@
 ---
-name: wayfinder
-description: Plan a huge chunk of work — more than one agent session can hold — as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.
+name: wayfinder（大型规划·手动）
+description: 太大、太模糊、一个session装不下的工作，拆成决策tickets地图，逐个消除迷雾。内部调用domain-modeling/grilling/research/prototype。Plan huge efforts as a shared map of decision tickets.
 disable-model-invocation: true
 ---
 
