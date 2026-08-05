@@ -1,0 +1,6 @@
+interface:
+  display_name: personal-commenting
+  short_description: 在已授权的代码修改批次涉及注释、JSDoc、docstring 或命名时使用。规范普通说明性注释、命名边界和 JavaScript
+    API 数据契约，不扩大业务修改范围。
+policy:
+  allow_implicit_invocation: true

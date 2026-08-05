@@ -1,5 +1,6 @@
 interface:
-  display_name: "Writing Great Skills"
-  short_description: "Principles for predictable skills"
+  display_name: writing-great-skills(写技能指南·手动)
+  short_description: 编写或编辑skill时的参考：怎么写description、步骤、参考材料、何时拆分skill。Reference for
+    writing predictable, well-structured skills.
 policy:
   allow_implicit_invocation: false

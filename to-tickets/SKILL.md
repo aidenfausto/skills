@@ -1,5 +1,5 @@
 ---
-name: to-tickets（拆分任务·手动）
+name: to-tickets(拆分任务·手动)
 description: 将spec拆成tracer-bullet垂直切片tickets，每个ticket声明阻塞关系，发布到issue tracker。Break spec into vertical-slice tickets with blocking edges.
 disable-model-invocation: true
 ---

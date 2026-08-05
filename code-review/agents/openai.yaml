@@ -1,3 +1,6 @@
 interface:
-  display_name: "Code Review"
-  short_description: "Review a diff on standards and spec"
+  display_name: code-review(代码审查·↑被implement调用)
+  short_description: 双轴审查：Standards(是否符合项目编码规范)和Spec(是否符合原始需求)。单独手动触发用于审查分支或PR；也被implement内部调用。Review
+    changes along Standards and Spec axes.
+policy:
+  allow_implicit_invocation: true

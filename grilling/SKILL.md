@@ -1,5 +1,5 @@
 ---
-name: grilling（压力追问·↑被5个skill调用·一般不手动）
+name: grilling(压力追问·↑被5个skill调用·一般不手动)
 description: 压力面试式追问的核心原语，一次问一个问题，等回答再继续。Relentlessly question a plan, one question at a time.
 ---
 

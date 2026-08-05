@@ -1,5 +1,5 @@
 ---
-name: implement（实现功能·手动）
+name: implement(实现功能·手动)
 description: 基于spec或ticket实现功能，内部先驱动tdd做红绿循环，完成后跑code-review审查，最后提交。Implement work from spec or tickets.
 disable-model-invocation: true
 ---

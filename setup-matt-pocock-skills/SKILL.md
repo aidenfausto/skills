@@ -1,6 +1,6 @@
 ---
-name: setup-matt-pocock-skills（初始化配置·↑被5个skill依赖·只跑一次）
-description: 新项目首次使用Matt技能体系前必须运行一次，配置issue tracker（GitHub/GitLab/本地markdown）、triage标签词汇、领域文档目录结构。Configure issue tracker, triage labels, and domain docs.
+name: setup-matt-pocock-skills(初始化配置·↑被5个skill依赖·只跑一次)
+description: 新项目首次使用Matt技能体系前必须运行一次，配置issue tracker(GitHub/GitLab/本地markdown)、triage标签词汇、领域文档目录结构。Configure issue tracker, triage labels, and domain docs.
 disable-model-invocation: true
 ---
 

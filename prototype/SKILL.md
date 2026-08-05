@@ -1,5 +1,5 @@
 ---
-name: prototype（原型验证·手动）
+name: prototype(原型验证·手动)
 description: 设计问题在纸面上想不清楚时，写一次性代码验证：状态模型对不对、UI该长什么样。Build throwaway code to answer a design question.
 ---
 

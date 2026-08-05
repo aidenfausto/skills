@@ -1,5 +1,5 @@
 ---
-name: research（调研·手动）
+name: research(调研·手动)
 description: 把阅读工作甩给后台agent，它查一手资料并输出带引用的Markdown，你继续干别的。Background agent investigates against primary sources.
 ---
 

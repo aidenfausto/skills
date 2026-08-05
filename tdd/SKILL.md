@@ -1,5 +1,5 @@
 ---
-name: tdd（测试驱动·↑被implement调用）
+name: tdd(测试驱动·↑被implement调用)
 description: 红绿循环：先写失败测试，再写最少代码通过，不在这一步重构。单独手动触发用于只写某个行为的测试；也被implement内部调用。Red-green-refactor loop, test-first development.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: resolving-merge-conflicts（解决冲突·手动）
+name: resolving-merge-conflicts(解决冲突·手动)
 description: git merge/rebase冲突时，理解双方意图后逐块解决，保留双方目的，跑完检查后提交。Resolve in-progress git merge/rebase conflicts.
 ---
 

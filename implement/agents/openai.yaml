@@ -1,5 +1,6 @@
 interface:
-  display_name: "Implement"
-  short_description: "Build work from a spec or tickets"
+  display_name: implement(实现功能·手动)
+  short_description: 基于spec或ticket实现功能，内部先驱动tdd做红绿循环，完成后跑code-review审查，最后提交。Implement
+    work from spec or tickets.
 policy:
   allow_implicit_invocation: false

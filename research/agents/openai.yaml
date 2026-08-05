@@ -1,3 +1,6 @@
 interface:
-  display_name: "Research"
-  short_description: "Research from high-trust sources"
+  display_name: research(调研·手动)
+  short_description: 把阅读工作甩给后台agent，它查一手资料并输出带引用的Markdown，你继续干别的。Background agent
+    investigates against primary sources.
+policy:
+  allow_implicit_invocation: true

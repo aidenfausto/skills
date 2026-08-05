@@ -1,5 +1,5 @@
 ---
-name: domain-modeling（术语锤炼/ADR·↑被追问/架构改进调用）
+name: domain-modeling(术语锤炼/ADR·↑被追问/架构改进调用)
 description: 当项目里出现模糊、歧义、一词多义的术语时，用它来锤炼定义并写入CONTEXT.md；需要记录不可逆的技术决策时，用它生成ADR。Build and sharpen a project's domain model and ADRs.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: handoff（交接文档·手动）
+name: handoff(交接文档·手动)
 description: 当前对话太长或需要分支时，压缩成markdown交接文件，下一个session引用它继续。Compact conversation into a handoff document.
 argument-hint: "What will the next session be used for?"
 disable-model-invocation: true

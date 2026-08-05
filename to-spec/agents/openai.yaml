@@ -1,5 +1,6 @@
 interface:
-  display_name: "To Spec"
-  short_description: "Turn a conversation into a spec"
+  display_name: to-spec(生成规格·手动)
+  short_description: 把当前对话已讨论的内容综合成一份spec(类似PRD)，发布到issue tracker。不会重新采访你，只做综合。Synthesize
+    conversation into a spec and publish.
 policy:
   allow_implicit_invocation: false
