@@ -1,6 +1,5 @@
 interface:
   display_name: grill-with-docs(带文档追问·手动)
-  short_description: 有代码库时的追问，同时产出CONTEXT.md和ADR。Relentless interview that also creates
-    ADRs and glossary.
+  short_description: 有代码库时的追问，同时产出CONTEXT.md和ADR。Relentless interview that also creates ADRs and glossary.
 policy:
   allow_implicit_invocation: false

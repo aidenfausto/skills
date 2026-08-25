@@ -1,0 +1,4 @@
+interface:
+  display_name: wizard(人工向导)
+  short_description: 为需要人工完成的配置、凭据或迁移步骤生成交互式 Bash 向导。 Generate an interactive bash wizard that walks a human through steps
+    only they can perform.

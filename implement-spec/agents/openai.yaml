@@ -1,0 +1,5 @@
+interface:
+  display_name: implement-spec(完整规格实现·手动)
+  short_description: 按完整规格和任务图实现一个完整变更。 Implement a specification in code.
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: writing-for-agents(编写Agent文档)
+  short_description: 编写供 Agent 使用的 Skill、AGENTS.md、CLAUDE.md 和指针文档。 Writing documents for agents. Use when creating or editing
+    skills, or modifying AGENTS.md or CLAUDE.md.

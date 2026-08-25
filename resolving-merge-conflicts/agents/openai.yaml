@@ -1,6 +1,3 @@
 interface:
   display_name: resolving-merge-conflicts(解决冲突·手动)
-  short_description: git merge/rebase冲突时，理解双方意图后逐块解决，保留双方目的，跑完检查后提交。Resolve in-progress
-    git merge/rebase conflicts.
-policy:
-  allow_implicit_invocation: true
+  short_description: git merge/rebase冲突时，理解双方意图后逐块解决，保留双方目的，跑完检查后提交。Resolve in-progress git merge/rebase conflicts.

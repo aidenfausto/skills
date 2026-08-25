@@ -1,6 +1,5 @@
 interface:
   display_name: triage(分类处理·手动)
-  short_description: 将issue tracker上的原始issue经过分类→验证→追问→写agent-ready brief的状态机。内部调用grilling做追问。Move
-    issues through triage roles.
+  short_description: 将issue tracker上的原始issue经过分类→验证→追问→写agent-ready brief的状态机。内部调用grilling做追问。Move issues through triage roles.
 policy:
   allow_implicit_invocation: false

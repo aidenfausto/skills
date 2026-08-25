@@ -4,4 +4,4 @@ description: 无代码库时的压力面试式追问，独立使用。Relentless
 disable-model-invocation: true
 ---
 
-Run a `/grilling` session.
+Call the Skill tool with "grilling".

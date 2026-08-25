@@ -4,4 +4,4 @@ description: 有代码库时的追问，同时产出CONTEXT.md和ADR。Relentles
 disable-model-invocation: true
 ---
 
-Run a `/grilling` session, using the `/domain-modeling` skill.
+Call the Skill tool twice, for "grilling" and "domain-modeling".

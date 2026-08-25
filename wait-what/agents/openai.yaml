@@ -1,0 +1,5 @@
+interface:
+  display_name: wait-what(重新解释·手动)
+  short_description: '上一条没讲明白时，用必要上下文和简洁技术英语重新表达。 Stop. That last message did not land: re-pitch it.'
+policy:
+  allow_implicit_invocation: false

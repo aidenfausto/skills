@@ -1,6 +1,5 @@
 interface:
   display_name: teach(教学·手动)
-  short_description: 多session教学工作区，支持课程、学习记录、参考材料的状态化管理。Stateful multi-session teaching
-    workspace.
+  short_description: 多session教学工作区，支持课程、学习记录、参考材料的状态化管理。Stateful multi-session teaching workspace.
 policy:
   allow_implicit_invocation: false

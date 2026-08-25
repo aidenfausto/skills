@@ -1,0 +1,5 @@
+interface:
+  display_name: retro(会话复盘·手动)
+  short_description: 复盘编码会话并提出 Agent 环境改进建议。 Conduct a retrospective on a coding session.
+policy:
+  allow_implicit_invocation: false
